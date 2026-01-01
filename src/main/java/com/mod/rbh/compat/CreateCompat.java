@@ -1,7 +1,7 @@
 package com.mod.rbh.compat;
 
-import net.minecraftforge.common.crafting.conditions.IConditionBuilder;
-import net.minecraftforge.fml.ModList;
+import net.neoforged.neoforge.common.crafting.conditions.IConditionBuilder;
+import net.neoforged.fml.ModList;
 
 import java.util.function.Consumer;
 

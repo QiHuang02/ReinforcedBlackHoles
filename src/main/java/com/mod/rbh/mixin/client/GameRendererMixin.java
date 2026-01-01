@@ -61,7 +61,7 @@ public class GameRendererMixin implements IGameRenderer {
                     d0 *= Mth.lerp(minecraft.options.fovEffectScale().get(), 1.0D, (double) 0.85714287F);
                 }
 
-                return (float) net.minecraftforge.client.ForgeHooksClient.getFieldOfView(renderer, pActiveRenderInfo, minecraft.getPartialTick(), d0, true);
+                return (float) net.neoforged.neoforge.client.ForgeHooksClient.getFieldOfView(renderer, pActiveRenderInfo, minecraft.getPartialTick(), d0, true);
             }
         }
         return reinforcedBlackHoles$cachedFov;

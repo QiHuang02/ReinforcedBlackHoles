@@ -5,7 +5,7 @@ import com.mod.rbh.items.SingularityRifle;
 import com.mod.rbh.utils.FirearmMode;
 import net.minecraft.client.Minecraft;
 import net.minecraft.world.item.ItemStack;
-import net.minecraftforge.event.TickEvent;
+import net.neoforged.neoforge.event.TickEvent;
 
 public class ClientSoundHandler {
     private static ItemHoldLoopingSound currentLoopSound = null;

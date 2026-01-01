@@ -4,11 +4,11 @@ import com.mod.rbh.client.RifleShootAnimHelper;
 import com.mod.rbh.items.renderer.ExtendedRifleItemRenderer;
 import com.mod.rbh.shaders.RifleHoleEffectInstanceHolder;
 import com.mod.rbh.sound.ClientSoundHandler;
-import net.minecraftforge.client.event.*;
-import net.minecraftforge.client.gui.overlay.VanillaGuiOverlay;
-import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.eventbus.api.IEventBus;
-import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.neoforge.client.event.*;
+import net.neoforged.neoforge.client.gui.overlay.VanillaGuiOverlay;
+import net.neoforged.neoforge.event.TickEvent;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 
 public class RBHClientForge {
 

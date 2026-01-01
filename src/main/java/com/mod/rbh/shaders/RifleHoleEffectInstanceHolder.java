@@ -2,7 +2,7 @@ package com.mod.rbh.shaders;
 
 import com.mod.rbh.ReinforcedBlackHoles;
 import com.mod.rbh.utils.FirearmDataUtils;
-import net.minecraftforge.event.TickEvent;
+import net.neoforged.neoforge.event.TickEvent;
 
 import javax.annotation.Nullable;
 import java.util.*;
